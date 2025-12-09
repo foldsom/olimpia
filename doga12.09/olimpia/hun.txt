@@ -1,0 +1,27 @@
+1960;Gergely KULCSAR;gerelyhajítás;7
+1968;Jolan KLEIBER-KONTSEK;diszkoszvetés;7
+1922;Imre NEMETH;kalapácsvetés;7
+1912;Mor KOVACS;gerelyhajítás;7
+1922;Odon FOLDESSY;távolugrás;7
+1968;Gergely KULCSAR;gerelyhajítás;7
+2012;Krisztian PARS;kalapácsvetés;7
+1960;Gyula ZSIVOTZKY;kalapácsvetés;5
+1961;Vilmos VARJU;súlylökés;7
+1928;Bela SZEPES-STRAUCH;gerelyhajítás;5
+1996;Balazs KISS;kalapácsvetés;7
+1900;Rudolf BAUER;diszkoszvetés;7
+1961;Gyula ZSIVOTZKY;kalapácsvetés;5
+1936;Ibolya CSAK;magasugrás;7
+1968;Lazar LOVASZ;kalapácsvetés;7
+1900;Lajos GÖNCZY;magasugrás;7
+1918;Olga GYARMATI;távolugrás;7
+1968;Gyula ZSIVOTZKY;kalapácsvetés;7
+1916;Miklos NEMETH;gerelyhajítás;7
+2001;Zoltan KOVAGO;diszkoszvetés;5
+1922;Jozsef CSERMAK;kalapácsvetés;7
+1918;Imre NEMETH;kalapácsvetés;7
+1961;Gergely KULCSAR;gerelyhajítás;5
+1968;Angela NEMETH-RANKY;gerelyhajítás;7
+1918;Jozsef VARSZEGI;gerelyhajítás;7
+1961;Marta ANTAL-RUDAS;gerelyhajítás;5
+Összes magyar: 26
